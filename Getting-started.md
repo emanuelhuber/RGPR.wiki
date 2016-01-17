@@ -11,7 +11,7 @@
   * [Short R introduction](http://cran.r-project.org/doc/contrib/Torfs+Brauer-Short-R-Intro.pdf) 
   * [R course](http://www.rochester.edu/college/psc/thestarlab/help/rcourse/R-Course.pdf)
 
-# Installation of RGPR
+# Installation of `RGPR`
 
 ```{r,eval=FALSE}
 required("devtools")

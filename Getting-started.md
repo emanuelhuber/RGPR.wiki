@@ -17,3 +17,9 @@
 required("devtools")
 devtools::install_github("username/packagename")
 ```
+Note: if necessary, use the `lib` argument of the function `install_github()` to define the library directory where to install the package. Example: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
+
+# Load the package `RGPR`
+```{r,eval=FALSE}
+library(RGPR)
+```

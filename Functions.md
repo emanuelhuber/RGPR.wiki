@@ -79,11 +79,7 @@
 * `interpTraces()`
 
 
-## Interpretation/delineation
-
-## Export function
-
 # RGPRsurvey
-# Reading/writing
+## Reading/writing
 
-# Plot
+## Plot

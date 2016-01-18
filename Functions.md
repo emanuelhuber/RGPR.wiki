@@ -1,6 +1,12 @@
 # RGPR
-## Reading/writing
-* `readGPR()` format DT1 (Sensors&Software), rds (R-format)
+## Reading/writing/export
+* `readGPR()`: format DT1 (Sensors&Software), rds (R-format)
+* `writeGPR()`: format DT1 (Sensors&Software), rds (R-format)
+* `exportPDF()`
+* `exportDelineations()`
+* `exportFID()`: ASCII-file
+* `exportCoord()`: output either SpatialLines or SpatialPoints
+* `exportProc()`: ASCII-file
 
 ## Plot
 * `plot()`:
@@ -8,6 +14,7 @@
    * `type = "wiggles"`
 * `plot3D()`
 * `plotAmpl()`
+* `plotDelineations()`, `identifyDelineation()`
 
 ## Analysis
 * `getAmpl()`
@@ -34,8 +41,8 @@
    * `gammaCorrection()`
    * `rmsScaling()`
 * Frequency filters:
-   * `freqFilter()`
-   * `fkFilter()`
+   * 1D `freqFilter()`
+   * 2D `fkFilter()`
    * `rotatePhase()`
 * Deconvolution: `deconvolution()`
    * `method = spiking`
@@ -45,6 +52,15 @@
    * `reverse()`
    * `upsample()`
    * `traceShift()`
+* Migration: `migration` (only static migration for the moment)
+
+
+## Delineations (interpretation)
+* `delineate()`
+* `addDelineation()`
+* `rmDelineations()`
+* `delineations()`
+* `showDelineations()`
 
 ## Miscellaneous
 ### Mathematics
@@ -59,6 +75,8 @@
 * `as.list()`
 * `as.SpatialLines()`
 * `as.SpatialPoints()`
+### Trace positions
+* `interpTraces()`
 
 
 ## Interpretation/delineation

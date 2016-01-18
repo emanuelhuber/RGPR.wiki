@@ -1,4 +1,4 @@
-# RGPR
+# Class RGPR
 ## Reading/writing/export
 * `readGPR()`: format DT1 (Sensors&Software), rds (R-format)
 * `writeGPR()`: format DT1 (Sensors&Software), rds (R-format)
@@ -79,7 +79,7 @@
 * `interpTraces()`
 
 
-# RGPRsurvey
+# Class RGPRsurvey
 ## Reading/writing
 
 ## Plot

@@ -11,16 +11,12 @@
   * [Short R introduction](http://cran.r-project.org/doc/contrib/Torfs+Brauer-Short-R-Intro.pdf) 
   * [R course](http://www.rochester.edu/college/psc/thestarlab/help/rcourse/R-Course.pdf)
 
-# Installation of `RGPR`
+# Install and load `RGPR`
 
 ```{r,eval=FALSE}
-required("devtools")
-devtools::install_github("username/packagename")
+required("devtools")   # package "devtools" used to install RGPR
+devtools::install_github("emanuelhuber/RGPR")  # install RGPR
+library(RGPR)   # load RGPR in the current R session
 ```
 Note: if necessary, use the `lib` argument of the function `install_github()` to define the library directory where to install the package. 
 For example with Ubuntu: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
-
-# Load the package `RGPR`
-```{r,eval=FALSE}
-library(RGPR)
-```

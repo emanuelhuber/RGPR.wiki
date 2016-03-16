@@ -63,11 +63,11 @@
 * `showDelineations()`
 
 ## Miscellaneous
-### Mathematics
-* Operations `+`, `-`, `*`, `/`, `^`
-* `max()`, `min()`, `mean()`, `median()`, `summary()`, `range()`, `abs()`, `sign()`, `sqrt()`, `ceiling()`, ...
+### Mathematical operators and functions
+* Operators: `+`, `-`, `*`, `/`, `^`
+* Functions: `max()`, `min()`, `mean()`, `median()`, `summary()`, `range()`, `abs()`, `sign()`, `sqrt()`, `ceiling()`, ...
 
-### Matrix
+### Matrix functions
 * `length()`, `nrow()`, `ncol()`, `dim()`
 
 ### Coercion
@@ -75,14 +75,15 @@
 * `as.numeric()`
 * `as.double()`
 * `as.list()`
-* `as.SpatialLines()`
-* `as.SpatialPoints()`
+* `as.SpatialLines()`  (return the trace positions as of each GPR data as SpatialLines)
+* `as.SpatialPoints()` (return the trace positions as of all the GPR data as SpatialPoints)
 
 ### Trace positions
 * `interpTraces()`
 
 
 # Class RGPRsurvey
+
 ## Reading/writing
 
 ## Plot

@@ -66,8 +66,10 @@
 ### Mathematics
 * Operations `+`, `-`, `*`, `/`, `^`
 * `max()`, `min()`, `mean()`, `median()`, `summary()`, `range()`, `abs()`, `sign()`, `sqrt()`, `ceiling()`, ...
+
 ### Matrix
 * `length()`, `nrow()`, `ncol()`, `dim()`
+
 ### Coercion
 * `as.matrix()`
 * `as.numeric()`
@@ -75,6 +77,7 @@
 * `as.list()`
 * `as.SpatialLines()`
 * `as.SpatialPoints()`
+
 ### Trace positions
 * `interpTraces()`
 

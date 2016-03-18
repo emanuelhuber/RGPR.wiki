@@ -4,7 +4,7 @@ RGPR is a package for R to read, write, analyse and visualise ground-penetrating
 
 **Note**: The R-package is still in development.
 
-Feel free to contact me if you have any comments, wishes, recommendation etc.
+Feel free to contact me if you have any troubles, comments, wishes, recommendation, etc.
 ehuber@stanford.edu
 
 

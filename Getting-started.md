@@ -23,7 +23,7 @@ For example with Ubuntu: `devtools::install_github("username/packagename", lib="
 
 # Recommended directory/file organisation
 
->/name_of_survey
+```/name_of_survey
 
     /maps   
 
@@ -38,4 +38,4 @@ For example with Ubuntu: `devtools::install_github("username/packagename", lib="
         /totalStation
 
         /elevationGPR
-
+```

@@ -23,19 +23,14 @@ For example with Ubuntu: `devtools::install_github("username/packagename", lib="
 
 # Recommended directory/file organisation
 
-```/name_of_survey
-
-    /maps   
-
-    /processing
-
-    /rawGPR
-
-    /topo
-
-        /GPS
-
-        /totalStation
-
-        /elevationGPR
+```
+/name_of_survey   (put your R-script)
+    /maps         (maps, sketches of the GPR survey)
+    /processing   (the processed files, use sub-directories)
+    /rawGPR       (the raw data, never modify this files)
+    /topo         (topographic data)
+        /GPS            (GPS data, converted in shapefiles)
+        /totalStation   (topographic data measured with a total station)
+        /elevationGPR   (if available, 1 file for each GPR file containing
+                         the x,y,z coordinates of every traces)
 ```

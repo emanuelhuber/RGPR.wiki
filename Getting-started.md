@@ -1,5 +1,5 @@
 
-# Software
+## Software
 
 1. Download R from the [R Cran website](http://cran.r-project.org) and install it.
 2. Optionally install a R-editor:
@@ -11,7 +11,7 @@
   * [Short R introduction](http://cran.r-project.org/doc/contrib/Torfs+Brauer-Short-R-Intro.pdf) 
   * [R course](http://www.rochester.edu/college/psc/thestarlab/help/rcourse/R-Course.pdf)
 
-# Install and load `RGPR`
+## Install and load `RGPR`
 
 ```{r,eval=FALSE}
 require("devtools")   # package "devtools" used to install RGPR
@@ -21,7 +21,7 @@ library(RGPR)   # load RGPR in the current R session
 Note: if necessary, use the `lib` argument of the function `install_github()` to define the library directory where to install the package. 
 For example with Ubuntu: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
 
-# Recommended directory/file organisation
+## Recommended directory/file organisation
 
 ```
 /name_of_survey   (put your R-script)

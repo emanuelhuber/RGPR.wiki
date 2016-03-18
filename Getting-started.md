@@ -20,3 +20,13 @@ library(RGPR)   # load RGPR in the current R session
 ```
 Note: if necessary, use the `lib` argument of the function `install_github()` to define the library directory where to install the package. 
 For example with Ubuntu: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
+
+# Recommended directory/file organisation
+/name_of_survey
+    /maps   
+    /processing
+    /rawGPR
+    /topo
+        /GPS
+        /totalStation
+        /elevationGPR

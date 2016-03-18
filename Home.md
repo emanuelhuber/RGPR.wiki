@@ -2,11 +2,11 @@ RGPR is a package for R to read, write, analyse and visualise ground-penetrating
 
 > R is a [free] programming language and software environment for statistical computing and graphics supported by the R Foundation for Statistical Computing ([Wikipedia > R](https://en.wikipedia.org/wiki/R_%28programming_language%29)).
 
-The pages of this wiki will help you to install and to work with RGPR.
+The pages of this wiki give you an overview of RGPR and show you how to install it and work with it.
 
-**Note**: The R-package is still in development.
+**Note**: This R-package is still in development.
 
-Feel free to contact me if you have any troubles, comments, wishes, recommendation, etc.
+Feel free to contact me if you have any troubles, questions, comments, wishes, etc.
 ehuber@stanford.edu
 
 

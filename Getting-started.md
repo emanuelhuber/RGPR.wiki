@@ -22,7 +22,8 @@ Note: if necessary, use the `lib` argument of the function `install_github()` to
 For example with Ubuntu: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
 
 # Recommended directory/file organisation
-/name_of_survey
+
+>/name_of_survey
 
     /maps   
 

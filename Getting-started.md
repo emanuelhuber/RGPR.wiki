@@ -21,6 +21,15 @@ library(RGPR)   # load RGPR in the current R session
 Note: if necessary, use the `lib` argument of the function `install_github()` to define the library directory where to install the package. 
 For example with Ubuntu: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
 
+### Error 'C:\Program is not recognized as an internal or external command'
+
+``uninstall R
+``re-install R/Rtools/Rstudio on C: (not C:\Program Files)
+``Go to your windows variables (Controll Panel)
+``Edit PATH field with the following path: C:\R\R-3.0.1\bin;C:\R\R-3.0.1\bin\i386;C:\R\R-3.0.1\bin\x64;
+[from here](https://github.com/ramnathv/slidify/issues/247)
+
+
 ## Recommended directory/file organisation
 
 ```

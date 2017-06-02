@@ -1,6 +1,6 @@
 ## Recent functions for the class `GPRsurvey`
 
-    # 1. create an object of the class GPRsurvey
+     # 1. create an object of the class GPRsurvey
      SU <- GPRsurvey(LINES)
      
      # function "linkCoordFid" relates FIDs to trace position (x,y,z) !!!

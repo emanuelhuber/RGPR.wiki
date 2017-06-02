@@ -20,6 +20,3 @@
      # 6. you can also only reverse some specific lines
      SUr <- reverse(SU, id = c("YLINE01" , "YLINE30"))
      SUr <- reverse(SU, id = seq(1, 30, by = 2))
-     SUr <- reverse(SU, id = c("YLINE01" , "YLINE30"))
-     
-     plot(SUr)

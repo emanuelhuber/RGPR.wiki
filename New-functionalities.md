@@ -9,13 +9,15 @@
      
      # 3. interpolate trace positions
      SU <- interpPos( SU , fids , r = r)
+     plot(SU)
      
      # 4. reverse the GPR lines s.t. they are all oriented in the same direction
      SUr <- reverse(SU)
-     
-     # 5. compare
-     plot(SU)
      plot(SUr)
+     
+     # 5. rotate survey
+     SUrot <- rotate(SUr, alpha = pi/75)
+     plot(SUrot)
 
      # 6. you can also only reverse some specific lines
      SUr <- reverse(SU, id = c("YLINE01" , "YLINE30"))

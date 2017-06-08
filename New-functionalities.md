@@ -2,7 +2,7 @@
 
 1. create an object of the class GPRsurvey
 
-     SU <- GPRsurvey(LINES)
+    SU <- GPRsurvey(LINES)
      
 2. "linkCoordFid()" relates FIDs to trace position (x,y,z)
 

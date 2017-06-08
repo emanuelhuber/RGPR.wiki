@@ -22,7 +22,7 @@ plot(SU)
 SUr <- reverse(SU)
 plot(SUr)
 ```
-you can also only reverse some specific lines
+    you can also only reverse some specific lines
 ```r
 SUr <- reverse(SU, id = c("YLINE01" , "YLINE30"))
 SUr <- reverse(SU, id = seq(1, 30, by = 2))
@@ -34,7 +34,8 @@ plot(SUrot)
 ```
 
 6. sequentially apply processing step on an object of the class `GPRsurvey`
-Create a list of lists defining the processing steps. The name of each sublist (e.g., `agc`) correspond to the name of the processing function, each sublist corresponds to the `argument = values` as defined by the processing function.
+
+    Create a list of lists defining the processing steps. The name of each sublist (e.g., `agc`) correspond to the name of the processing function, each sublist corresponds to the `argument = values` as defined by the processing function.
 
 ```r
 prc <- list("gain"    = list(type = "agc", w = 10),

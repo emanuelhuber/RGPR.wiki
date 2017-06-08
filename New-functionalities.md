@@ -22,7 +22,8 @@ plot(SU)
 SUr <- reverse(SU)
 plot(SUr)
 ```
-    you can also only reverse some specific lines
+  you can also only reverse some specific lines
+
 ```r
 SUr <- reverse(SU, id = c("YLINE01" , "YLINE30"))
 SUr <- reverse(SU, id = seq(1, 30, by = 2))

@@ -1,7 +1,8 @@
 RGPR is a package for R to read, write, analyse and visualise ground-penetrating radar (GPR) data.
 
 ---
-**Note** This wiki is under construction. Check rather the companion website for more info, tutorials, etc. at [http://emanuelhuber.github.io/RGPR/](http://emanuelhuber.github.io/RGPR/)
+**Note** 
+This wiki is under construction. Check rather the companion website for more info, tutorials, etc. at [http://emanuelhuber.github.io/RGPR/](http://emanuelhuber.github.io/RGPR/)
 ---
 
 

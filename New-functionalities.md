@@ -1,3 +1,13 @@
+## Time-zero, first wave break, etc.
+
+```r
+data(frenkeLine00)
+tfb <- firstBreak(frenkeLine00)
+t0 <- firstBreakToTime0(tfb, frenkeLine00, c0 = 0.299)
+time0(frenkeLine00) <- t0
+frenkeLine00_2 <- time0Cor(frenkeLine00, method = "pchip")
+```
+
 ## Recent functions for the class `GPRsurvey`
 
 1. create an object of the class GPRsurvey

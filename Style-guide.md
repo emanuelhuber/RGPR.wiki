@@ -83,7 +83,7 @@
     + use `paste0()` instead of `paste(..., sep = "")`
     + use `message()` inside a function instead of `cat()` or `print()`!
   
-## Tricks
+# Tricks
 * `invisible()`: Return a (temporarily) invisible copy of an object, used in plot function
 * `missing()`: check if an arguments is missing
 * Don't want to pass `...`-arguments to a function? Solution: use a wrapper function, where the args after `...` are the args that you don't want to have in the function. e.g.:
@@ -94,3 +94,12 @@
     }
     ```
 * `unname()`
+
+## Loops
+* Use `seq_along(x)` to protect against instances where `x` is empty:
+    ```{r}
+    for(i in seq_along(x)){
+        doThatThing(i)
+    } 
+    ```
+* Use `apply()`, `lapply()`, `Mapply()`, `outer()`, `Reduce()`, `Filter()`, `Map()`, `Negate()`, Position()`, etc. when possible

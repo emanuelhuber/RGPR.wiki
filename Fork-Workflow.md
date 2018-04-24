@@ -25,6 +25,9 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
     git commit -a -m "comment to my commit"
     ```
-6. The branch gets pushed to the developer's own server-side copy.
+6. Push the branch to the developer's own server-side copy
+    ```
+    git push origin master
+    ```
 7. The developer opens a pull request from the new branch to the 'official' repository.
 8. The pull request gets approved for merge and is merged into the original server-side repository

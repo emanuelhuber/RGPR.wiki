@@ -83,5 +83,14 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```sh
     git push origin feature_branch_name
     ```
-3. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
-4. The pull request gets approved for merge and is merged into the original server-side repository
+3. Open a pull request on github (go to your branch, click on "New pull request").
+4. Your pull request will be first reviewed:
+> This experience also allows the peer reviewer to place a comment on any line within the update. This will be communicated back to the editor of origin. This review experience really allows for everyone on the team to be actively involved in each update.
+4. Once the reviewer has approved the editors updates, the pull request gets approved for merge and is merged into the original server-side repository
+Once the branch is merged, delete the obsolete branch from your local repository:
+
+```sh
+git checkout master
+git branch -d feature_branch_name
+```
+

@@ -1,11 +1,4 @@
 # Variables / objects
-* empty slot should have length 0: `length(object@mySlot) = 0`. Therefore, use: 
-    + `character(0)` (instead of `""`, because `length("") = 1`),
-    + `matrix(ncol = 0, nrow = 0)`,
-    + `numeric(0)`,
-    + `integer(0)`,
-    + `list()`
-
 ## Naming:
 * `myVariableName`
 * variable names should be nouns
@@ -30,6 +23,12 @@
 
 ## S4
 * with generic method: use exactly the same arguments as the existing methods. To know the arguments of a method use `args(myMethod)`.
+* empty slot should have length 0: `length(object@mySlot) = 0`. Therefore, use: 
+    + `character(0)` (instead of `""`, because `length("") = 1`),
+    + `matrix(ncol = 0, nrow = 0)`,
+    + `numeric(0)`,
+    + `integer(0)`,
+    + `list()`
 
 
 

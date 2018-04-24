@@ -3,11 +3,11 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
 # Initialisation
 1. Fork an 'official' server-side repository. This creates your own server-side copy
 2. Clone the new server-side copy to your local system
-    ```
+    ```sh
     git clone https://github.com/username/RGPR.git
     ```
     and move to the created "RGPR" repository
-    ```
+    ```sh
     cd RGPR
     ```
 3. Add Git remote path for the 'official' repository to the local clone
@@ -16,26 +16,26 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     - `upstream` = name of the remote  for the official repository.
 
     create the upstream remote:
-    ```
+    ```sh
     git remote add upstream https://github.com/emanuelhuber/RGPR.git
     ```
 4. Check if the connection with the github works
-    ```
+    ```sh
     git remote -v
     ```
 
 # Create a new branch
 1. Before you create a new branch, make sure that:
     - you are in the master branch (i.e., the checked out branch is master)
-        ```
+        ```sh
         git checkout master
         ```
     - the master branch on your local machine is up-to-date with the official master branch
-        ```
+        ```sh
         git pull upstream master
         ```
 2. Create a new local feature branch and switch to it
-    ```
+    ```sh
     git checkout -b feature_branch_name
     ```
     Notes: `-b` argument is to switch directly to the created branch
@@ -61,8 +61,8 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
 
 3. Commit the changes you made:
-    ```
-    git add -A
+    ```sh
+    git add -A    # equivalent to git add --all
     git commit -m "a commit message in the present tense"
     ```
 6. Open a pull request from the new branch `feature_branch_name` to the 'official' repository

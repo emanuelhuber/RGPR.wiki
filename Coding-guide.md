@@ -17,12 +17,17 @@
 * each function should either returns an object, or has a side-effect
 * processing functions should return the processed object in the same format (such that the processing functions could be combined in a pipeline)
 
+## Generalities
+* function arguments defining a window length (or similar): argument in time or length unit (not in number of points/pixels)
+* Only use `return()` for early returns. Otherwise rely on R to return the result of the last evaluated expression.
+
 ## Naming
 * `doThatThing()`
 * function name should be a verb
 * Favour explicit, lengthy names, over short, implicit, names
 * Make sure that function families are identified by a common prefix, not a common suffix.
 * private function starts with a dot. Example: `.myPrivateFunction()`.
+
 ## S4
 * with generic method: use exactly the same arguments as the existing methods. To know the arguments of a method use `args(myMethod)`.
 
@@ -86,12 +91,7 @@
       y <- a * b + c
     }
     ```
-* for functions in time domain, use either the number of points or the time
-* `return()` Only use `return()` for early returns. Otherwise rely on R to return the result of the last evaluated expression.
-* Miscenallenous
-    + use `paste0()` instead of `paste(..., sep = "")`
-    + use `message()` inside a function instead of `cat()` or `print()`!
-  
+
 # Tricks
 * use `paste0()` instead of `paste(..., sep = "")`
 * use `message()` inside a function instead of `cat()` or `print()`!
@@ -157,8 +157,12 @@ proc(x) <- getArgs( addArgs = c('FUN' = funName))
 #' Description
 #'
 #' Details
-#' @param parameter1 Description parameter1
-#' @param parameter2 Description parameter2
+#' @param parameter1 [\code{character(1)}]\cr
+#'                   Description parameter1
+#'                   Default is 1.
+#' @param parameter2 [\code{numeric}] \cr
+#'                   Description parameter2
+#'                   Default is 100.100.
 #' @return A nice value
 #' examples
 #' sum(1:10)
@@ -169,6 +173,42 @@ proc(x) <- getArgs( addArgs = c('FUN' = funName))
 myFunction <- function(..., na.rm = TRUE){}
 ```
 
+### Arguments
+A scalar integer parameter
+```r
+#' @param n [\code{integer(1)}]\cr
+#'   My argument.
+#'   Default is 1.
+```
+
+An integer vector of arbitrary size
+```r
+#' @param x [\code{integer}]\cr
+#'   The vector.
+```
+
+An S3 object of a class you defined in the same package.
+```r
+#' @param obj [\code{GPR-class}]\cr
+#'   A nice object of class GPR.
+```
+
+Data type for returned object.
+```r
+#' @return [\code{integer(1)}]\cr
+#'   Returns the length of the vector.
+```
+
+Object class:
+- `list`
+- `character`
+- `numeric`
+- `integer`
+- `complex` (imaginary)
+- `logical`
+- `matrix`
+- `array`
+- `ANY`
 
 ## Class
 

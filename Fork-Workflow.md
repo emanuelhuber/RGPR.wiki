@@ -38,9 +38,13 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
     git checkout -b feature_branch_name
     ```
+    Notes: `-b` argument is to switch directly to the created branch
+3. Push the branch on github :
+    ```sh
+    git push origin feature_branch_name
+    ```
     Notes:
-    - `-b` argument is to switch directly to the created branch
-    - to find out what branches are available and what the current branch name is, execute `git branch`
+    - execute `git branch` to find
 5. Make changes on the new branch (edit code) and commit these changes:
     ```
     git commit -a -m "comment to my commit"

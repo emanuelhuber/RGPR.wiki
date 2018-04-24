@@ -2,7 +2,18 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
 
 1. A developer 'forks' an 'official' server-side repository. This creates their own server-side copy.
 2. The new server-side copy is cloned to their local system.
+    ```
+    git clone https://github.com/username/RGPR.git
+    ```
 3. A Git remote path for the 'official' repository is added to the local clone.
+    convention:
+    - `origin` = name of the remote for your forked repository (automatically created when you run git clone)
+    - `upstream` = name of the remote  for the official repository.
+
+    create the upstream remote:
+    ```
+    git remote add upstream https://github.com/emanuelhuber/RGPR.git
+    ```
 4. A new local feature branch is created.
 5. The developer makes changes on the new branch.
 6. New commits are created for the changes.

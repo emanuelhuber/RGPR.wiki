@@ -44,8 +44,23 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     git push origin feature_branch_name
     ```
     Notes:
-    - execute `git branch` to find
-5. Make changes on the new branch (edit code) and commit these changes:
+    - execute `git branch` to find out the local branches (the branch marked with an `*` is the checked out branch). 
+    - execute `git branch -r` to find out the remote branches. 
+
+# Edit your code until you are satisfied
+1. Make some changes 
+2. Make sure you are in your branch before you commit something
+    ```sh
+    git branch
+    ```
+    The branch marked with an `*` is the checked out branch.
+    If you are not in your branch, move to it
+
+    ```sh
+    git checkout <name_of_your_new_branch>
+    ```
+
+3. Commit the changes you made:
     ```
     git commit -a -m "comment to my commit"
     ```

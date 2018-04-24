@@ -102,4 +102,4 @@
         doThatThing(i)
     } 
     ```
-* Use `apply()`, `lapply()`, `Mapply()`, `outer()`, `Reduce()`, `Filter()`, `Map()`, `Negate()`, Position()`, etc. when possible
+* Use `apply()`, `lapply()`, `Mapply()`, `outer()`, `Reduce()`, `Filter()`, `Map()`, `Negate()`, `Position()`, `replicate()`, etc. when possible

@@ -12,11 +12,13 @@
 * `fPath` (instead of filePath, fileName, filename, path)
 
 # Functions
+* don't repeat yourself
 * keep functions as simple as possible (generally each function does one thing)
 * each function should either returns an object, or has a side-effect
 * processing functions should return the processed object in the same format (such that the processing functions could be combined in a pipeline)
 
 ## Naming
+* `doThatThing()`
 * function name should be a verb
 * Favour explicit, lengthy names, over short, implicit, names
 * Make sure that function families are identified by a common prefix, not a common suffix.
@@ -28,15 +30,53 @@
 
 
 # Code style
+* spacing
+    ```r
+    average <- mean(feet/12 + inches, na.rm = TRUE)
+    sqrt(x^2 + y^2)
+    x <- 1:10
+    base::get
+    y ~ x
+    tribble( 
+      ~col1, ~col2,
+      "a", "b"
+    )
+
+    # and not
+    average<-mean(feet/12 + inches,na.rm=TRUE)
+    sqrt(x ^ 2 + y ^ 2)
+    x <- 1 : 10
+    base :: get
+    y~x
+    ```
 * Line length: 80 characters
     Split file names, warning and error messages, e.g.,
     ```r
     warning("This a very, very, very long",
             "warning")
     ```
+* Assignment: Use <-, not =, e.g.,
+    ```r
+    x <- 10 + y
+    # and not
+    x = 10 + y
+    ```
+* Indenting
+    ```r
+    if(y < 0 && debug){
+      message("y is negative")
+    }
 
-
-
+    if(y == 0){
+      if(x > 0){
+        log(x)
+      }else{
+        message("x is negative or zero")
+      }
+    }else{
+      y^x
+    }
+    ```
 * for functions in time domain, use either the number of points or the time
 * `return()` Only use `return()` for early returns. Otherwise rely on R to return the result of the last evaluated expression.
 * Miscenallenous

@@ -201,7 +201,22 @@ Data type for returned object.
 #'   Returns the length of the vector.
 ```
 
-Object class/type:
+R has 6 (although we will not discuss the raw class for this workshop) atomic vector types ([source](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)).
+- character
+- numeric (real or decimal)
+- integer
+- logical
+- complex
+- raw
+
+R has many data structures. These include ([source](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)).
+- atomic vector
+- list
+- matrix
+- data frame
+- factors
+
+Object class/type [source](https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-of-things-in-r-mode-and-class-and-type):
 
 |spoken type         |class       |mode        |typeof      |storage.mode |
 |--------------------|------------|------------|------------|-------------|

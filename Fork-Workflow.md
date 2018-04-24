@@ -16,6 +16,13 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
 4. A new local feature branch is created.
 5. The developer makes changes on the new branch.
+    In the developer's local copy of the forked repository they can edit code, commit changes, and create branches just like in other Git workflows:
+    ```
+    git checkout -b some-feature
+    # Edit some code
+    git commit -a -m "Add first draft of some feature"
+    ```
+
 6. New commits are created for the changes.
 7. The branch gets pushed to the developer's own server-side copy.
 8. The developer opens a pull request from the new branch to the 'official' repository.

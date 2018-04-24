@@ -77,6 +77,15 @@
       y^x
     }
     ```
+    for long code lines:
+    ```r
+    long_function_name <- function(a = "a long argument",
+                                   b = "another argument",
+                                   c = "another long argument") {
+      # As usual code is indented by two spaces.
+      y <- a * b + c
+    }
+    ```
 * for functions in time domain, use either the number of points or the time
 * `return()` Only use `return()` for early returns. Otherwise rely on R to return the result of the last evaluated expression.
 * Miscenallenous

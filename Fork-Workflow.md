@@ -1,6 +1,7 @@
 Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 
-1. A developer 'forks' an 'official' server-side repository. This creates their own server-side copy
+# Initialisation
+1. Fork an 'official' server-side repository. This creates your own server-side copy
 2. Clone the new server-side copy to your local system
     ```
     git clone https://github.com/username/RGPR.git

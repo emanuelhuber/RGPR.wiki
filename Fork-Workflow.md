@@ -14,21 +14,17 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
     git remote add upstream https://github.com/emanuelhuber/RGPR.git
     ```
-4. Create a new local feature branch
+4. Create a new local feature branch and switch to it
     ```
-    git checkout -b some-feature
-    # Edit some code
-    git commit -a -m "Add first draft of some feature"
+    git checkout -b feature_branch_name
     ```
-5. The developer makes changes on the new branch.
-    In the developer's local copy of the forked repository they can edit code, commit changes, and create branches just like in other Git workflows:
+    Notes:
+    - `-b` argument is to switch directly to the created branch
+    - to find out what branches are available and what the current branch name is, execute `git branch`
+5. Make changes on the new branch (edit code) and commit these changes:
     ```
-    git checkout -b some-feature
-    # Edit some code
-    git commit -a -m "Add first draft of some feature"
+    git commit -a -m "comment to my commit"
     ```
-
-6. New commits are created for the changes.
-7. The branch gets pushed to the developer's own server-side copy.
-8. The developer opens a pull request from the new branch to the 'official' repository.
-9. The pull request gets approved for merge and is merged into the original server-side repository
+6. The branch gets pushed to the developer's own server-side copy.
+7. The developer opens a pull request from the new branch to the 'official' repository.
+8. The pull request gets approved for merge and is merged into the original server-side repository

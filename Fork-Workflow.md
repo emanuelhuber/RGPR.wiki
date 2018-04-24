@@ -29,12 +29,10 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     1. check that your branch is up-to-date with the official branch
         ```
         git pull upstream master
-    ```
+        ```
     2. Push the branch to the developer's own server-side copy
-
-    ```
-    git push origin feature-branch
-    ```
+        ```
+        git push origin feature-branch
+        ```
     3. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
-
 7. The pull request gets approved for merge and is merged into the original server-side repository

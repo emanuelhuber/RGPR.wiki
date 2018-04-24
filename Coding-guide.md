@@ -176,8 +176,8 @@ myFunction <- function(..., na.rm = TRUE){}
 A scalar integer parameter
 ```r
 #' @param n [\code{integer(1)}]\cr
-#'   My argument.
-#'   Default is 1.
+#'          My argument.
+#'          Default is 1.
 ```
 
 An integer vector of arbitrary size
@@ -189,7 +189,7 @@ An integer vector of arbitrary size
 An S3 object of a class you defined in the same package.
 ```r
 #' @param obj [\code{GPR-class}]\cr
-#'   A nice object of class GPR.
+#'            An object of the class GPR.
 ```
 
 Data type for returned object.
@@ -217,8 +217,10 @@ Object class:
 #' Description: An S4 class to represent a ground-penetrating radar (GPR) data.
 #'
 #' Details concerning the class = TODO
-#' @slot version A length-one character vector indicating the version of RGPR
-#' @slot data A \eqn{m \times n} 
+#' @slot version [\code{character(1)}]\cr
+#'               version of RGPR
+#' @slot data [\code{matrix(m,n)}]
+#'            Matrix whose columns correspond to GPR traces 
 #' @name GPR-class
 #' @rdname GPR-class
 #' @export
@@ -249,7 +251,8 @@ setGenericVerif("CMPAnalysis", function(x, method = c("semblance",
 #' or seq(x@antsep, by = x@dx, length.out = length(x))
 #'
 #' Details...
-#' @param x An object of the class \code{GPR}
+#' @param x [\code{GPR-class}]\cr
+#'          An object of the class \code{GPR}
 #' @param method A length-one character vector 
 #' @rdname CMPAnalysis-methods
 #' @aliases CMPAnalysis,GPR-method

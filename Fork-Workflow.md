@@ -6,6 +6,10 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
     git clone https://github.com/username/RGPR.git
     ```
+    and move to the created "RGPR" repository
+    ```
+    cd RGPR
+    ```
 3. Add Git remote path for the 'official' repository to the local clone
     convention:
     - `origin` = name of the remote for your forked repository (automatically created when you run git clone)
@@ -15,7 +19,22 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
     git remote add upstream https://github.com/emanuelhuber/RGPR.git
     ```
-4. Create a new local feature branch and switch to it
+4. Check if the connection with the github works
+    ```
+    git remote -v
+    ```
+
+# Create a new branch
+1. Before you create a new branch, make sure that:
+    - you are in the master branch (i.e., the checked out branch is master)
+        ```
+        git checkout master
+        ```
+    - the master branch on your local machine is up-to-date with the official master branch
+        ```
+        git pull upstream master
+        ```
+2. Create a new local feature branch and switch to it
     ```
     git checkout -b feature_branch_name
     ```

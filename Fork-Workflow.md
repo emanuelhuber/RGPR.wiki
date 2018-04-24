@@ -1,7 +1,7 @@
 Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 
 # Initialisation
-1. Fork an 'official' server-side repository. This creates your own server-side copy
+1. Fork the'official' server-side repository RGPR. This creates your own server-side copy
 2. Clone the new server-side copy to your local system
     ```sh
     git clone https://github.com/username/RGPR.git

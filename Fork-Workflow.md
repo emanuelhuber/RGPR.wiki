@@ -47,7 +47,7 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     - execute `git branch` to find out the local branches (the branch marked with an `*` is the checked out branch). 
     - execute `git branch -r` to find out the remote branches. 
 
-# Edit your code until you are satisfied
+# Edit your code
 1. Make some changes 
 2. Make sure you are in your branch before you commit something
     ```sh
@@ -65,14 +65,21 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     git add -A    # equivalent to git add --all
     git commit -m "a commit message in the present tense"
     ```
+4. Push the branch to your remote repository
+
+    ```sh
+    git push origin feature_branch_name
+    ```
+
+# Open a pull request
 6. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
-    1. check that your branch is up-to-date with the official branch
-        ```
-        git pull upstream master
-        ```
-    2. Push the branch to the developer's own server-side copy
-        ```
-        git push origin feature-branch
-        ```
-    3. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
-7. The pull request gets approved for merge and is merged into the original server-side repository
+1. check that your branch is up-to-date with the official branch
+    ```sh
+    git pull upstream master
+    ```  
+2. Push the branch to the developer's own server-side copy
+    ```sh
+    git push origin feature_branch_name
+    ```
+3. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
+4. The pull request gets approved for merge and is merged into the original server-side repository

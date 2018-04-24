@@ -11,6 +11,7 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     cd RGPR
     ```
 3. Add Git remote path for the 'official' repository to the local clone
+
     convention:
     - `origin` = name of the remote for your forked repository (automatically created when you run git clone)
     - `upstream` = name of the remote  for the official repository.

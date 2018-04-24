@@ -62,7 +62,8 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
 
 3. Commit the changes you made:
     ```
-    git commit -a -m "a commit message in the present tense"
+    git add -A
+    git commit -m "a commit message in the present tense"
     ```
 6. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
     1. check that your branch is up-to-date with the official branch

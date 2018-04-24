@@ -73,7 +73,8 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```
 
 # Open a pull request
-6. Open a pull request from the new branch `feature_branch_name` to the 'official' repository
+> One of the key points of the feature branch workflow is that the developer who wrote the code does not merge the code with master until there has been a peer review.
+
 1. check that your branch is up-to-date with the official branch
     ```sh
     git pull upstream master

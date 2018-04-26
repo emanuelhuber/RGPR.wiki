@@ -9,10 +9,7 @@
 * keep functions as simple as possible (generally each function does one thing)
 * each function should either returns an object, or has a side-effect
 * processing functions should return the processed object in the same format (such that the processing functions could be combined in a pipeline)
-
-## Generalities
 * function arguments defining a window length (or similar): argument in time or length unit (not in number of points/pixels)
-* Only use `return()` for early returns. Otherwise rely on R to return the result of the last evaluated expression.
 
 ## Naming
 * `doThatThing()`

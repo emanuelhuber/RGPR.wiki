@@ -180,7 +180,7 @@ proc(x) <- getArgs( addArgs = list('eigenvalues' = 1:10, 'w' = 30.4))
 myFunction <- function(..., na.rm = TRUE){}
 ```
 
-### Arguments
+### Arguments (`@param`) and return (`@return`)
 
 Adapted from [rdatsci Style-Guide](https://github.com/rdatsci/PackagesInfo/wiki/R-Style-Guide)
 
@@ -194,7 +194,7 @@ A scalar integer parameter
 An integer vector of arbitrary size
 ```r
 #' @param x [\code{integer}]\cr
-#'   The vector.
+#'          Recorded data.
 ```
 
 An S3 object of a class you defined in the same package.
@@ -206,9 +206,10 @@ An S3 object of a class you defined in the same package.
 Data type for returned object.
 ```r
 #' @return [\code{integer(1)}]\cr
-#'   Returns the length of the vector.
+#'         Returns the length of the vector.
 ```
 
+Adapted from [source](https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-of-things-in-r-mode-and-class-and-type):
 
 |       type         |defined length                         | undefined length          |
 |--------------------|---------------------------------------|---------------------------|
@@ -236,75 +237,9 @@ Data type for returned object.
 |formula             |-                                      | `[\code{formula}]`        |
 |expression          |-                                      | `[\code{expression}]`     |
 |function            |-                                      | `[\code{function}]`       |
+|                    |                                       |                           |
+| class object       |-                                      | `[\code{ClassName-class}]`|
 
-
-
-R has 6 (although we will not discuss the raw class for this workshop) atomic vector types ([source](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)).
-- character
-- numeric (real or decimal)
-- integer
-- logical
-- complex
-- raw
-
-R has many data structures. These include ([source](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)).
-- atomic vector
-- list
-- matrix
-- data frame
-- factors
-
-Object class/type [source](https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-of-things-in-r-mode-and-class-and-type):
-
-|spoken type         |class       |mode        |typeof      |storage.mode |
-|--------------------|------------|------------|------------|-------------|
-|logical vector      |logical     |logical     |logical     |logical      |
-|integer vector      |integer     |numeric     |integer     |integer      |
-|numeric vector      |numeric     |numeric     |double      |double       |
-|complex vector      |complex     |complex     |complex     |complex      |
-|character vector    |character   |character   |character   |character    |
-|raw vector          |raw         |raw         |raw         |raw          |
-|factor              |factor      |numeric     |integer     |integer      |
-|logical matrix      |matrix      |logical     |logical     |logical      |
-|numeric matrix      |matrix      |numeric     |double      |double       |
-|logical array       |array       |logical     |logical     |logical      |
-|numeric array       |array       |numeric     |double      |double       |
-|list                |list        |list        |list        |list         |
-|pairlist            |pairlist    |pairlist    |pairlist    |pairlist     |
-|data frame          |data.frame  |list        |list        |list         |
-|closure function    |function    |function    |closure     |function     |
-|primitive function  |function    |function    |builtin     |function     |
-|special function    |function    |function    |special     |function     |
-|environment         |environment |environment |environment |environment  |
-|null                |NULL        |NULL        |NULL        |NULL         |
-|formula             |formula     |call        |language    |language     |
-|expression          |expression  |expression  |expression  |expression   |
-|call                |call        |call        |language    |language     |
-|name                |name        |name        |symbol      |symbol       |
-|paren in expression |(           |(           |language    |language     |
-|brace in expression |{           |call        |language    |language     |
-|S3 lm object        |lm          |list        |list        |list         |
-|S4 dummy object     |dummy       |S4          |S4          |S4           |
-|external pointer    |externalptr |externalptr |externalptr |externalptr  |
-
-* `vector`: 1D data of any type. If the type is defined, use 
-    - `numeric` (e.g., `numeric(1)`, `numeric(n)`, `numeric`)
-    - `integer`
-    - `character` 
-    - `logical`
-    - `complex` (imaginary)
-    - `factors`
-* matrix (two-dimensional data)
-    - `numeric` (e.g., `numeric(2,2)`, `numeric(n,m)`, `numeric`)
-    - `integer`
-    - `character` 
-    - `logical`
-    - `complex` (imaginary)
-    - `factors`
-- `list`
-- `matrix`
-- `array`
-- `ANY`
 
 ## Class
 

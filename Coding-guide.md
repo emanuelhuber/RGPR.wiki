@@ -118,28 +118,37 @@
 
 # Keeping track of the processing
 
-The adopted notations is:
+The function `getArgs()` when put inside a method captures the method name, its argument names and the values passed to the arguments. Therefore, it is possible to keep track of the processing applied to the GPR data by storing the captured information into the `@proc` slot. The adopted notations is:
 
 ```r
-functionName@arg1=val1+arg2=val2+arg3=val3
+functionName//arg1=val1+arg2=val2+arg3=val3
 ```
-
-Within a method, to add the current processing step and its arguments, write
-```r
-proc(x) <- getArgs()
-```
-
-To insert "manually" an additional processing step, use the function `addArg()`:
-  ```r
-proc(x) <- getArgs( addArgs = c('arg10' = val10, 'arg11' = val11))
-```
-
-But unfortunately, the function name when passed as argument (e.g. `FUN = mean`) is not caught by the method `getArgs()` and must be explicitely extracted and provided:
+The method must have as first argument an object of the class `GPR`. Here an example:
 
 ```r
-funName <- getFunName(FUN)
-proc(x) <- getArgs( addArgs = c('FUN' = funName))
+setMethod("dcshift", "GPR", function(x, u, FUN = mean){
+    shift <- matrix(apply(x[u,],2, FUN), nrow = nrow(x), 
+                    ncol=ncol(x), byrow = TRUE)
+    x <-  x - shift
+    # funName <- getFunName(FUN)
+    # proc(x) <- getArgs(addArgs = c('FUN' = getFunName(FUN)))
+    proc(x) <- getArgs()
+    # proc(x) <- paste0("dcshift>u=", head(u,1),":",tail(u,1), "+", 
+                      # "FUN=",funName)
+    return(x)
+  } 
+)
 ```
+
+To insert "manually" an additional processing step, use the function `addArg()` (but normally you don't need it):
+
+```r
+proc(x) <- getArgs( addArgs = list('arg10' = val10, 'arg11' = val11))
+```
+
+For example:
+
+
 
 # Documentation
 

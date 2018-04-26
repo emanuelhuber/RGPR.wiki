@@ -210,32 +210,32 @@ Data type for returned object.
 ```
 
 
-|       type         |defined length                       | undefined length        |
-|--------------------|-------------------------------------|----------------------   |
-|logical vector      |[\code{logical(n)}]                  | [\code{logical}]        |
-|integer vector      |[\code{integer(n)}]                  | [\code{integer}]        |
-|numeric vector      |[\code{numeric(n)}]                  | [\code{numeric}]        |
-|complex vector      |[\code{numeric(n)}]                  | [\code{numeric}]        |
-|character vector    |[\code{numeric(n)}]                  | [\code{numeric}]        |
-|raw vector          |[\code{raw(n)}]                      | [\code{raw}]            |
-|                    |                                     |                         |
-|factor              |??                                   |??                       |
-|                    |                                     |                         |
-|undefined matrix    |[\code{matrix(m,n)}]                 | [\code{matrix}]         |
-|logical matrix      |[\code{logical matrix(m,n)}]         | [\code{logical matrix}] |
-|numeric matrix      |[\code{numeric matrix(m,n)}]         | [\code{numeric matrix}] |
-|                    |                                     |                         |
-|undefined array     |[\code{array(n1,n2,n3,...)}]         | [\code{array}]          |
-|logical array       |[\code{logical array(n1,n2,n3,...)}] | [\code{logical array}]  |
-|numeric array       |[\code{numeric array(n1,n2,n3,...)}] | [\code{numeric array}]  |
-|                    |                                     |                         |
-|list                |[\code{list(n)}]                     |[\code{list}]            |
-|pairlist            |??                                   |??                       |
-|                    |                                     |                         |
-|data frame          |[\code{data.frame(m,n)}]             |[\code{data.frame}]      |
-|formula             |-                                    |[\code{formula}]         |
-|expression          |-                                    |[\code{expression}]      |
-|function            |-                                    |[\code{function}]        |
+|       type         |defined length                         | undefined length          |
+|--------------------|---------------------------------------|---------------------------|
+|logical vector      |`[\code{logical(n)}]`                  | `[\code{logical}]`        |
+|integer vector      |`[\code{integer(n)}]`                  | `[\code{integer}]`        |
+|numeric vector      |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |
+|complex vector      |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |
+|character vector    |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |
+|raw vector          |`[\code{raw(n)}]`                      | `[\code{raw}]`            |
+|                    |                                       |                           |
+|factor              |??                                     |??                         |
+|                    |                                       |                           |
+|undefined matrix    |`[\code{matrix(m,n)}]`                 | `[\code{matrix}]`         |
+|logical matrix      |`[\code{logical matrix(m,n)}]`         | `[\code{logical matrix}]` |
+|numeric matrix      |`[\code{numeric matrix(m,n)}]`         | `[\code{numeric matrix}]` |
+|                    |                                       |                           |
+|undefined array     |`[\code{array(n1,n2,n3,...)}]`         | `[\code{array}]`          |
+|logical array       |`[\code{logical array(n1,n2,n3,...)}]` | `[\code{logical array}]`  |
+|numeric array       |`[\code{numeric array(n1,n2,n3,...)}]` | `[\code{numeric array}]`  |
+|                    |                                       |                           |
+|list                |`[\code{list(n)}]`                     | `[\code{list}]`           |
+|pairlist            |??                                     |??                         |
+|                    |                                       |                           |
+|data frame          |`[\code{data.frame(m,n)}]`             | `[\code{data.frame}]`     |
+|formula             |-                                      | `[\code{formula}]`        |
+|expression          |-                                      | `[\code{expression}]`     |
+|function            |-                                      | `[\code{function}]`       |
 
 
 

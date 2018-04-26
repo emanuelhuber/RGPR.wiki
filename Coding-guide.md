@@ -209,6 +209,36 @@ Data type for returned object.
 #'   Returns the length of the vector.
 ```
 
+
+|spoken type         |defined length                       | undefined length        |typeof      |storage.mode |
+|--------------------|-------------------------------------|----------------------|------------|-------------|
+|logical vector      |[\code{logical(n)}]                  | [\code{logical}]     |logical     |logical      |
+|integer vector      |[\code{integer(n)}]                  | [\code{integer}]     |integer     |integer      |
+|numeric vector      |[\code{numeric(n)}]                  | [\code{numeric}]     |double      |double       |
+|complex vector      |[\code{numeric(n)}]                  | [\code{numeric}]     |complex     |complex      |
+|character vector    |[\code{numeric(n)}]                  | [\code{numeric}]     |character   |character    |
+|raw vector          |[\code{raw(n)}]                      | [\code{raw}]     |raw         |raw          |
+|--------------------|-------------------------------------|----------------------|------------|-------------|
+|factor              |??                                   |??     |integer     |integer      |
+|--------------------|-------------------------------------|----------------------|------------|-------------|
+|undefined matrix    |[\code{matrix(m,n)}]                 | [\code{matrix}]     |integer     |integer      |
+|logical matrix      |[\code{logical matrix(m,n)}]         | [\code{logical matrix}] |logical     |logical      |
+|numeric matrix      |[\code{numeric matrix(m,n)}]         | [\code{numeric matrix}] |double      |double       |
+|--------------------|-------------------------------------|----------------------|------------|-------------|
+|undefined array     |[\code{array(n1,n2,n3,...)}]         | [\code{array}]     |integer     |integer      |
+|logical array       |[\code{logical array(n1,n2,n3,...)}] | [\code{logical array}] |logical     |logical      |
+|numeric array       |[\code{numeric array(n1,n2,n3,...)}] | [\code{numeric array}] |double      |double       |
+|--------------------|-------------------------------------|----------------------|------------|-------------|
+|list                |[\code{list(n)}]                     |[\code{list}]         |list        |list         |
+|pairlist            |??                                   |??    |pairlist    |pairlist     |
+|--------------------|-------------------------------------|----------------------|------------|-------------|
+|data frame          |[\code{data.frame(m,n)}]             |[\code{data.frame}]        |list        |list         |
+|formula             |-                                    |[\code{formula}]        |language    |language     |
+|expression          |-                                    |[\code{expression}]  |expression  |expression   |
+|function            |-                                    |[\code{function}]        |language    |language     |
+
+
+
 R has 6 (although we will not discuss the raw class for this workshop) atomic vector types ([source](https://swcarpentry.github.io/r-novice-inflammation/13-supp-data-structures/)).
 - character
 - numeric (real or decimal)

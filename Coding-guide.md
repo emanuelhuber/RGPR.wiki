@@ -147,7 +147,9 @@ proc(x) <- getArgs( addArgs = list('arg10' = val10, 'arg11' = val11))
 ```
 
 For example:
-
+```r
+proc(x) <- getArgs( addArgs = list('eigenvalues' = 1:10, 'w' = 30.4))
+```
 
 
 # Documentation

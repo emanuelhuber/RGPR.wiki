@@ -1,7 +1,10 @@
 Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 
+# Create an account
+Create an account on [GitHub](https://github.com/)
+
 # Initialisation
-1. Fork the'official' server-side repository RGPR. This creates your own server-side copy
+1. [Fork](https://guides.github.com/activities/forking/) the 'official' server-side repository `RGPR`. This creates your own server-side copy
 2. Clone the new server-side copy to your local system
     ```sh
     git clone https://github.com/username/RGPR.git
@@ -83,7 +86,7 @@ Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workf
     ```sh
     git push origin feature_branch_name
     ```
-3. Open a pull request on github (go to your branch, click on "New pull request").
+3. Open a [pull request](https://guides.github.com/activities/forking/#making-a-pull-request) on github (go to your branch, click on "New pull request").
 4. Your pull request will be first reviewed:
 > This experience also allows the peer reviewer to place a comment on any line within the update. This will be communicated back to the editor of origin. This review experience really allows for everyone on the team to be actively involved in each update.
 4. Once the reviewer has approved the editors updates, the pull request gets approved for merge and is merged into the original server-side repository

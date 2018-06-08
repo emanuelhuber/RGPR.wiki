@@ -1,3 +1,7 @@
+Feel free to contact me if you have any troubles, questions, comments, wishes, etc.
+
+emanuel.huber@alumni.ethz.ch
+
 Adapted from [atlassian](https://www.atlassian.com/git/tutorials/comparing-workflows/forking-workflow)
 
 # Create an account

@@ -1,3 +1,12 @@
+Feel free to contact me if you have any troubles, questions, comments, wishes, etc.
+
+emanuel.huber@alumni.ethz.ch
+
+Check the companion website for tutorials:
+
+[http://emanuelhuber.github.io/RGPR/](http://emanuelhuber.github.io/RGPR/)
+
+
 ## Time-zero, first wave break, etc.
 
 ```r

@@ -26,12 +26,6 @@ library(RGPR)   # load RGPR in the current R session
 Note: if necessary, use the `lib` argument of the function `install_github()` to define the library directory where to install the package. 
 For example with Ubuntu: `devtools::install_github("username/packagename", lib="/usr/lib/R/library/")`.
 
-## Tutorials
-
-Check the companion website for tutorials:
-
-[http://emanuelhuber.github.io/RGPR/](http://emanuelhuber.github.io/RGPR/)
-
 ### Error 'C:\Program is not recognized as an internal or external command'
 
 ``uninstall R
@@ -47,6 +41,14 @@ Check the companion website for tutorials:
 [check also](https://cran.r-project.org/bin/windows/rw-FAQ.html#How-do-I-install-R-for-Windows_003f)
 
 Maybe, update the filepath to R in the manager!!!
+
+
+
+## Tutorials
+
+Check the companion website for tutorials:
+
+[http://emanuelhuber.github.io/RGPR/](http://emanuelhuber.github.io/RGPR/)
 
 ## Recommended directory/file organisation
 

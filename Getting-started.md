@@ -18,7 +18,7 @@ emanuel.huber@alumni.ethz.ch
 
 ## Install and load `RGPR`
 
-```{r,eval=FALSE}
+```r
 require("devtools")   # package "devtools" used to install RGPR
 devtools::install_github("emanuelhuber/RGPR")  # install RGPR
 library(RGPR)   # load RGPR in the current R session

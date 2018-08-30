@@ -1,4 +1,4 @@
-RGPR is a package for R to read, write, analyse and visualise ground-penetrating radar (GPR) data.
+RGPR is a free and open-source software package for ground-penetrating radar (GPR) data processing
 
 ---
 **Note** 
@@ -51,4 +51,3 @@ frenkeLine00  # data from the package
 plot(frenkeLine00)
 
 ```
-

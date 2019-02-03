@@ -4,9 +4,13 @@ setClass(
   contains = "VIRTUAL",
   slots = c(
     version      = "character",  # class version
-    data         = "ANY",        # 
-    z            = "numeric",    # depth/time position
-    x            = "numeric",    # trace position
+    name         = "character",  # data name
+    desc         = "character",  # data description
+    date         = "character",  # survey date (format %Y-%m-%d)
+    path         = "character",  # data filepath
+    surveymode   = "character",  # survey mode (reflection/CMP)
+    data         = "array",      # 
+    pos          = "numeric",    # trace position
     time0        = "numeric",    # time-zero (first air-wave arrival)
     time         = "numeric",    # time of the trace recording
     fid          = "character",  # fiducial marks/markers
@@ -16,16 +20,11 @@ setClass(
     trans        = "matrix",     # transmitter coordinates (x,y,z)
     coordref     = "numeric",    # coordinates references
     freq         = "numeric",    # antenna frequency
-    dz           = "numeric",    # time/depth sampling
-    dx           = "numeric",    # spatial trace sampling
     antsep       = "numeric",    # antenna separation
-    name         = "character",  # data name
-    description  = "character",  # data description
-    filepath     = "character",  # data filepath
+    v            = "numeric",    # depth/time position (vertical)
+
     zunit    = "character",  # time/depth unit
     xunit      = "character",  # spatial unit
-    surveymode   = "character",  # survey mode (reflection/CMP)
-    date         = "character",  # survey date (format %Y-%m-%d)
     crs          = "character",  # coordinate reference system of coord
     proc         = "character",  # processing steps
     vel          = "list",       # velocity model

@@ -32,8 +32,9 @@ setClass(
     v            = "numeric",    # depth/time position (vertical)
     vunit        = "character",  # time/depth unit
 
-    proc         = "list",       # processing steps
     vel          = "function",   # velocity model (function of x, y, z)
+
+    proc         = "list",       # processing steps
     delineations = "list",       # delineations
     hd           = "list"        # data from header file/meta-data
   )

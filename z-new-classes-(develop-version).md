@@ -55,7 +55,7 @@ setClass(
 ```r
 setClass(
   Class = "GPRstack",
-  contains = "GPRvirtual",
+  contains = "GPRvirtual"
   # slots = c( data = "array")
 )
 ```

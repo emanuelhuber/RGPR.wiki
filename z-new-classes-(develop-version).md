@@ -23,10 +23,9 @@ setClass(
     coord        = "matrix",     # trace coordinates (x,y,z)
     rec          = "matrix",     # receiver coordinates (x,y,z)
     trans        = "matrix",     # transmitter coordinates (x,y,z)
-    # ? coordref     = "numeric",    # coordinates references
-
     spunit       = "character",  # spatial unit
     crs          = "character",  # coordinate reference system of @coord
+    # ? coordref     = "numeric",    # coordinates references
     
     v            = "numeric",    # depth/time position (vertical)
     vunit        = "character",  # time/depth unit

@@ -18,8 +18,8 @@ setClass(
     pos          = "numeric",    # trace position
     time0        = "numeric",    # time-zero (first air-wave arrival)
     time         = "numeric",    # time of the trace recording
-    fid          = "character",  # fiducial marks/markers
     antsep       = "numeric",    # antenna separation
+    fid          = "character",  # fiducial marks/markers
     ann          = "character",  # annotation (e.g. intersections)
     
     coord        = "matrix",     # trace coordinates (x,y,z)
@@ -60,3 +60,29 @@ setClass(
   # slots = c( data = "array")
 )
 ```
+
+**Class `GPRcube`**
+
+```r
+setClass(
+  Class = "GPRcube",
+  contains = "GPRstack",
+  slots = c(
+#   pos          = "numeric",    # trace position
+    xpos         = "numeric",    # trace position along x-axis
+    ypos         = "numeric",    # trace position along y-axis
+    time0        = "matrix",     # time-zero (first air-wave arrival)
+    time         = "matrix",     # time of the trace recording
+    antsep       = "matrix",     # antenna separation
+    fid          = "matrix",     # mode = character, fiducial marks/markers
+    ann          = "matrix",     # mode = character, annotation (e.g. intersections)
+    
+    coord        = "numeric",    # coordinate grid corner (x,y,z)
+    # rec        = "matrix",     # receiver coordinates (x,y,z)
+    # trans      = "matrix",     # transmitter coordinates (x,y,z)
+    transf       = "numeric",    # affine transformation parameters
+    
+  )
+)
+```
+affine transformation parameters: check [here](https://cran.r-project.org/web/packages/stars/vignettes/data_model.html)

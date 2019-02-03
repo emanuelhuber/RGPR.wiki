@@ -68,7 +68,7 @@ setClass(
   Class = "GPRcube",
   contains = "GPRstack",
   slots = c(
-#   pos          = "numeric",    # trace position
+    # pos        = "numeric",    # trace position
     xpos         = "numeric",    # trace position along x-axis
     ypos         = "numeric",    # trace position along y-axis
     time0        = "matrix",     # time-zero (first air-wave arrival)

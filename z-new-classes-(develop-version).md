@@ -1,3 +1,5 @@
+**Class `GPRvirtual`**
+
 ```r
 setClass(
   Class = "GPRvirtual",
@@ -25,7 +27,7 @@ setClass(
     trans        = "matrix",     # transmitter coordinates (x,y,z)
     spunit       = "character",  # spatial unit
     crs          = "character",  # coordinate reference system of @coord
-    # ? coordref     = "numeric",    # coordinates references
+    # ? coordref = "numeric",    # coordinates references
     
     v            = "numeric",    # depth/time position (vertical)
     vunit        = "character",  # time/depth unit
@@ -35,5 +37,25 @@ setClass(
     delineations = "list",       # delineations
     hd           = "list"        # data from header file/meta-data
   )
+)
+```
+
+**Class `GPR`**
+
+```r
+setClass(
+  Class = "GPR",
+  contains = "GPRvirtual"
+  # slots = c(data = "matrix") class matrix = array
+)
+```
+
+**Class `GPRstack`**
+
+```r
+setClass(
+  Class = "GPRstack",
+  contains = "GPRvirtual",
+  # slots = c( data = "array")
 )
 ```

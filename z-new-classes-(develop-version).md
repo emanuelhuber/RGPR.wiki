@@ -37,7 +37,8 @@ setClass(
 setClass(
   Class = "GPR",
   contains = "GPRvirtual"
-  
+
+  slots = c(  
     x            = "numeric",    # trace position
     time0        = "numeric",    # time-zero (first air-wave arrival)
     time         = "numeric",    # time of the trace recording
@@ -48,7 +49,7 @@ setClass(
     coord        = "matrix",     # trace coordinates (x,y,z)
     rec          = "matrix",     # receiver coordinates (x,y,z)
     trans        = "matrix",     # transmitter coordinates (x,y,z)
-
+  )
 )
 ```
 
@@ -58,8 +59,9 @@ setClass(
 setClass(
   Class = "GPRstack",
   contains = "GPR"
-
-  formula  = "expression" # or "function" GPR = a*GPR1 + b*GPR2 + c*GPR3 + ....
+  slots = c(
+    formula  = "expression" # or "function" GPR = a*GPR1 + b*GPR2 + c*GPR3 + ....
+  )
 )
 ```
 

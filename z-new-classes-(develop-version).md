@@ -87,3 +87,13 @@ setClass(
 )
 ```
 affine transformation parameters: check [here](https://cran.r-project.org/web/packages/stars/vignettes/data_model.html)
+
+
+**Class `GPRslice`**
+
+```r
+setClass(
+  Class = "GPRslice",
+  contains = "GPRcube"
+)
+```

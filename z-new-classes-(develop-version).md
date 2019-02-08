@@ -19,8 +19,8 @@ setClass(
     crs          = "character",  # coordinate reference system of @coord
     # ? coordref = "numeric",    # coordinates references
     
-    v            = "numeric",    # depth/time position (vertical)
-    vunit        = "character",  # time/depth unit
+    z            = "numeric",    # depth/time position (vertical)
+    zunit        = "character",  # time/depth unit
 
     vel          = "function",   # velocity model (function of x, y, z)
 
@@ -38,7 +38,7 @@ setClass(
   Class = "GPR",
   contains = "GPRvirtual"
   
-    pos          = "numeric",    # trace position
+    x            = "numeric",    # trace position
     time0        = "numeric",    # time-zero (first air-wave arrival)
     time         = "numeric",    # time of the trace recording
     antsep       = "numeric",    # antenna separation
@@ -57,19 +57,9 @@ setClass(
 ```r
 setClass(
   Class = "GPRstack",
-  contains = "GPRvirtual"
+  contains = "GPR"
 
-    pos          = "numeric",    # trace position
-    time0        = "numeric",    # time-zero (first air-wave arrival)
-    time         = "numeric",    # time of the trace recording
-    antsep       = "numeric",    # antenna separation
-    fid          = "character",  # fiducial marks/markers
-    ann          = "character",  # annotation (e.g. intersections)
-    
-    coord        = "matrix",     # trace coordinates (x,y,z)
-    rec          = "matrix",     # receiver coordinates (x,y,z)
-    trans        = "matrix",     # transmitter coordinates (x,y,z)
-  
+  formula  = "expression" # or "function" GPR = a*GPR1 + b*GPR2 + c*GPR3 + ....
 )
 ```
 
@@ -81,8 +71,8 @@ setClass(
   contains = "GPRstack",
   slots = c(
 
-    xpos         = "numeric",    # trace position along x-axis
-    ypos         = "numeric",    # trace position along y-axis
+    x            = "numeric",    # trace position along x-axis
+    y            = "numeric",    # trace position along y-axis
     time0        = "matrix",     # time-zero (first air-wave arrival)
     time         = "matrix",     # time of the trace recording
     antsep       = "matrix",     # antenna separation

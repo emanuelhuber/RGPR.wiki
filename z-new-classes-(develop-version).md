@@ -15,16 +15,6 @@ setClass(
     
     data         = "array",      # 
     
-    pos          = "numeric",    # trace position
-    time0        = "numeric",    # time-zero (first air-wave arrival)
-    time         = "numeric",    # time of the trace recording
-    antsep       = "numeric",    # antenna separation
-    fid          = "character",  # fiducial marks/markers
-    ann          = "character",  # annotation (e.g. intersections)
-    
-    coord        = "matrix",     # trace coordinates (x,y,z)
-    rec          = "matrix",     # receiver coordinates (x,y,z)
-    trans        = "matrix",     # transmitter coordinates (x,y,z)
     spunit       = "character",  # spatial unit
     crs          = "character",  # coordinate reference system of @coord
     # ? coordref = "numeric",    # coordinates references
@@ -47,7 +37,18 @@ setClass(
 setClass(
   Class = "GPR",
   contains = "GPRvirtual"
-  # slots = c(data = "matrix") class matrix = array
+  
+    pos          = "numeric",    # trace position
+    time0        = "numeric",    # time-zero (first air-wave arrival)
+    time         = "numeric",    # time of the trace recording
+    antsep       = "numeric",    # antenna separation
+    fid          = "character",  # fiducial marks/markers
+    ann          = "character",  # annotation (e.g. intersections)
+    
+    coord        = "matrix",     # trace coordinates (x,y,z)
+    rec          = "matrix",     # receiver coordinates (x,y,z)
+    trans        = "matrix",     # transmitter coordinates (x,y,z)
+
 )
 ```
 
@@ -57,7 +58,18 @@ setClass(
 setClass(
   Class = "GPRstack",
   contains = "GPRvirtual"
-  # slots = c( data = "array")
+
+    pos          = "numeric",    # trace position
+    time0        = "numeric",    # time-zero (first air-wave arrival)
+    time         = "numeric",    # time of the trace recording
+    antsep       = "numeric",    # antenna separation
+    fid          = "character",  # fiducial marks/markers
+    ann          = "character",  # annotation (e.g. intersections)
+    
+    coord        = "matrix",     # trace coordinates (x,y,z)
+    rec          = "matrix",     # receiver coordinates (x,y,z)
+    trans        = "matrix",     # transmitter coordinates (x,y,z)
+  
 )
 ```
 
@@ -68,7 +80,7 @@ setClass(
   Class = "GPRcube",
   contains = "GPRstack",
   slots = c(
-    # pos        = "numeric",    # trace position
+
     xpos         = "numeric",    # trace position along x-axis
     ypos         = "numeric",    # trace position along y-axis
     time0        = "matrix",     # time-zero (first air-wave arrival)
@@ -78,10 +90,7 @@ setClass(
     ann          = "matrix",     # mode = character, annotation (e.g. intersections)
     
     coord        = "numeric",    # coordinate grid corner (x,y,z)
-    # rec        = "matrix",     # receiver coordinates (x,y,z)
-    # trans      = "matrix",     # transmitter coordinates (x,y,z)
-    transf       = "numeric",    # affine transformation parameters
-    
+    transf       = "numeric",    # affine transformation parameters (or @rot??)    
   )
 )
 ```

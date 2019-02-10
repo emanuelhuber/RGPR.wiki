@@ -39,7 +39,7 @@ setClass(
   contains = "GPRvirtual"
 
   slots = c(  
-    x            = "numeric",    # trace position
+    #x            = "numeric",    # trace position
     time0        = "numeric",    # time-zero (first air-wave arrival)
     time         = "numeric",    # time of the trace recording
     antsep       = "numeric",    # antenna separation

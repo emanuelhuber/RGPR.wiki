@@ -1,3 +1,14 @@
+Type of GPR data
+- reflection
+- CMP
+- CMP Analysis
+- Tensor (Jxx, Jyy, Jxy)
+- f-x-spectrum (f-x, phase-x)
+- f-k-spectrum
+- x-k-spectrum
+- eigenimage (a<sub>1</sub>I<sub>1</sub> + a<sub>2</sub>I<sub>2</sub> + ...)
+
+
 **Class `GPRvirtual`**
 
 ```r
@@ -46,7 +57,6 @@ setClass(
   - `ampl = f(freq/phase, pos)`
   - `ampl = f(depth, wavenumber/phase)`
   - `ampl = f(freq/phase, wavenumber/phase)`
-
 - add a slot **`@signal'** (what is measured, computed):
     - amplitude
     - coherency

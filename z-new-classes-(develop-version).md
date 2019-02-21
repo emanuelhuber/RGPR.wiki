@@ -10,7 +10,7 @@ setClass(
     desc         = "character",  # data description
     date         = "character",  # survey date (format %Y-%m-%d)
     path         = "character",  # data file path
-    mode   = "character",  # survey mode (reflection/CMP)
+    mode         = "character",  # survey mode (reflection/CMP)
     freq         = "numeric",    # antenna frequency
     
     data         = "array",      # 

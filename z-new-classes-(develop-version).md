@@ -97,3 +97,29 @@ setClass(
   contains = "GPRcube"
 )
 ```
+
+**Class GPRsurvey**
+
+```r
+setClass(
+  Class="GPRsurvey",  
+  slots=c(
+    version = "character",     # version of the class
+    filepaths = "character",     # filepath of the GPR data
+    names = "character",      # names of the GPR profiles
+    descriptions = "character",  # descriptions of the GPR profiles
+    freqs = "numeric",       # frequencies of the GPR profiles
+    lengths = "numeric",      # length in metres of the GPR profiles = [n]
+    surveymodes ="character",  # survey mode (reflection/CMP)
+    dates ="character",      # dates  of the GPR profiles
+    antseps ="numeric",      # antenna separation of the GPR profiles
+    posunit = "character",    # position units 
+    crs ="character",      # coordinates reference system
+    coordref="numeric",      # reference position
+    coords="list",        # (x,y,z) coordinates for each profiles
+    intersections="list",    # (x,y) position of the profile intersections
+    fids="list"          # fiducials of the GPR profiles
+  )
+)
+
+```

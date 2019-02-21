@@ -66,6 +66,7 @@ Empty slots:
 - `@freq`: numeric(0) -> check = `length(@freq) == 0`
 - `@data`: array(0, dim = c(0,0,0)) -> check = `length(@data) == 0`
 - `@proc`: list() -> check = `length(@proc) == 0`
+- `matrix(nrow = 0, ncol = 0)` -> `length(mat) == 0`
 
 **Class `GPR`**
 

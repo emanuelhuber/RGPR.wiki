@@ -10,13 +10,14 @@ setClass(
     desc         = "character",  # data description
     date         = "character",  # survey date (format %Y-%m-%d)
     path         = "character",  # data file path
-    mode         = "character",  # survey mode (reflection/CMP)
+    mode         = "character",  # reflection/CMP/CMPAnalysis/spectrum
     freq         = "numeric",    # antenna frequency
+    signal       = "character",  # amplitude/semblance/energy/orientation
     
     data         = "array",      # 
     
     spunit       = "character",  # spatial unit
-    crs          = "character",  # coordinate reference system of @coord
+    crs          = "CRS",        # coordinate reference system of @coord
     # ? coordref = "numeric",    # coordinates references
     
     z            = "numeric",    # depth/time position (vertical)
@@ -31,6 +32,29 @@ setClass(
 )
 ```
 
+- slot **`@signal'** (what is measured, computed):
+    - amplitude
+    - coherency
+    - semblance
+    - energy
+    - orientation
+    - anisotropy...
+- slot **`@mode`** to distinguish between:
+  - `ampl = f(depth, pos)` -> relfection
+  - `ampl = f(depth, velocity)` -> CMP/WARR
+  - `ampl = f(depth, antenna separation)` -> CMPAnalysis
+  - `ampl = f(freq/phase, pos)`
+  - `ampl = f(depth, wavenumber/phase)`
+  - `ampl = f(freq/phase, wavenumber/phase)`
+
+- add a slot **`@signal'** (what is measured, computed):
+    - amplitude
+    - coherency
+    - semblance
+    - energy
+    - orientation
+    - anisotropy...
+
 **Class `GPR`**
 
 ```r
@@ -39,11 +63,11 @@ setClass(
   contains = "GPRvirtual"
 
   slots = c(  
-    #x            = "numeric",    # trace position
+    # x            = "numeric",    # trace position
     time0        = "numeric",    # time-zero (first air-wave arrival)
     time         = "numeric",    # time of the trace recording
     antsep       = "numeric",    # antenna separation
-    fid          = "character",  # fiducial marks/markers
+    markers      = "character",  # fiducial marks/markers
     ann          = "character",  # annotation (e.g. intersections)
     
     coord        = "matrix",     # trace coordinates (x,y,z)
@@ -78,7 +102,7 @@ setClass(
     time0        = "matrix",     # time-zero (first air-wave arrival)
     time         = "matrix",     # time of the trace recording
     antsep       = "matrix",     # antenna separation
-    fid          = "matrix",     # mode = character, fiducial marks/markers
+    markers      = "matrix",     # mode = character, fiducial marks/markers
     ann          = "matrix",     # mode = character, annotation (e.g. intersections)
     
     coord        = "numeric",    # coordinate grid corner (x,y,z)
@@ -104,20 +128,25 @@ setClass(
 setClass(
   Class="GPRsurvey",  
   slots=c(
-    version = "character",     # version of the class
-    paths   = "character",     # filepath of the GPR data
-    names   = "character",    # names of the GPR profiles
-    desc    = "character",  # descriptions of the GPR profiles
-    freqs   = "numeric",    # frequencies of the GPR profiles
-    lengths = "numeric",      # GPR length in metres
-    modes   = "character",  # survey mode (reflection/CMP)
-    dates   = "character",      # dates  of the GPR profiles
-    antseps = "numeric",      # antenna separation of the GPR profiles
-    posunit = "character",    # position units 
-    crs     = "character",      # coordinates reference system
-    coordref = "numeric",      # reference position
+    version  = "character",   # version of the class
+    paths    = "character",   # filepath of the GPR data
+    names    = "character",   # names of the GPR profiles
+    desc     = "character",   # descriptions of the GPR profiles
+    freqs    = "numeric",     # frequencies of the GPR profiles
+    lengths  = "numeric",     # GPR length in metres
+    modes    = "character",   # survey mode (reflection/CMP)
+    dates    = "character",   # dates  of the GPR profiles
+    antseps  = "numeric",     # antenna separation of the GPR profiles
+    
+    spunit   = "character",   # spatial unit
+    crs      = "CRS",         # coordinate reference system of @coords
     coords   = "list",        # (x,y,z) coordinates for each profiles
-    intersec = "list",    # (x,y) position of the profile intersections
+    intersec = "list",        # (x,y) position of the profile intersections
+    # ? coordref = "numeric",   # coordinates references
+    
+    zwin     = "numeric",     # depth/time window (vertical)
+    zunit    = "character",   # time/depth unit
+
     fids     = "list"          # fiducials of the GPR profiles
   )
 )

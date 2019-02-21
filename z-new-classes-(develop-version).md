@@ -58,6 +58,15 @@ setClass(
   - `ampl = f(depth, wavenumber/phase)`
   - `ampl = f(freq/phase, wavenumber/phase)`
 
+
+Empty slots:
+- `@date`: `as.Date(NA)` -> check = `is.na(@date)`
+- `@crs`: `CRS()` -> check = `identical(x, CRS())`
+- `@name`: character(0) -> check = `length(@name) == 0`
+- `@freq`: numeric(0) -> check = `length(@freq) == 0`
+- `@data`: array(0, dim = c(0,0,0)) -> check = `length(@data) == 0`
+- `@proc`: list() -> check = `length(@proc) == 0`
+
 **Class `GPR`**
 
 ```r

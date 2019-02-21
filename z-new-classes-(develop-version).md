@@ -36,7 +36,7 @@ setClass(
 ```r
 setClass(
   Class = "GPR",
-  contains = "GPRvidrtual"
+  contains = "GPRvirtual"
 
   slots = c(  
     #x            = "numeric",    # trace position
@@ -70,7 +70,7 @@ setClass(
 ```r
 setClass(
   Class = "GPRcube",
-  contains = "GPRvidrtual",
+  contains = "GPRvirtual",
   slots = c(
 
     x            = "numeric",    # trace position along x-axis

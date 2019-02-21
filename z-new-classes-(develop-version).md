@@ -19,11 +19,11 @@ setClass(
     version      = "character",  # class version
     name         = "character",  # data name
     desc         = "character",  # data description
-    date         = "character",  # survey date (format %Y-%m-%d)
     path         = "character",  # data file path
     mode         = "character",  # reflection/CMP/CMPAnalysis/spectrum
-    freq         = "numeric",    # antenna frequency
     signal       = "character",  # amplitude/semblance/energy/orientation
+    date         = "Date",       # survey date (format %Y-%m-%d)
+    freq         = "numeric",    # antenna frequency
     
     data         = "array",      # 
     
@@ -139,14 +139,14 @@ setClass(
   Class="GPRsurvey",  
   slots=c(
     version  = "character",   # version of the class
+
     paths    = "character",   # filepath of the GPR data
     names    = "character",   # names of the GPR profiles
     desc     = "character",   # descriptions of the GPR profiles
-    freqs    = "numeric",     # frequencies of the GPR profiles
-    lengths  = "numeric",     # GPR length in metres
     modes    = "character",   # survey mode (reflection/CMP)
-    dates    = "character",   # dates  of the GPR profiles
+    dates    = "Date",        # dates  of the GPR profiles
     antseps  = "numeric",     # antenna separation of the GPR profiles
+    freqs    = "numeric",     # frequencies of the GPR profiles
     
     spunit   = "character",   # spatial unit
     crs      = "CRS",         # coordinate reference system of @coords

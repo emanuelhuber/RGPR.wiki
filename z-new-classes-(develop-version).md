@@ -57,13 +57,6 @@ setClass(
   - `ampl = f(freq/phase, pos)`
   - `ampl = f(depth, wavenumber/phase)`
   - `ampl = f(freq/phase, wavenumber/phase)`
-- add a slot **`@signal'** (what is measured, computed):
-    - amplitude
-    - coherency
-    - semblance
-    - energy
-    - orientation
-    - anisotropy...
 
 **Class `GPR`**
 

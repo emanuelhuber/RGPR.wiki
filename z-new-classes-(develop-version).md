@@ -168,6 +168,8 @@ setClass(
     intersec = "list",        # (x,y) position of the profile intersections
     # ? coordref = "numeric",   # coordinates references
     
+    ntraces  = "numeric"      # to control if nrow(@coord) == ncol(x[[i]])
+
     zwin     = "numeric",     # depth/time window (vertical)
     zunit    = "character",   # time/depth unit
 

@@ -54,9 +54,9 @@ setClass(
   - `ampl = f(depth, pos)` -> relfection
   - `ampl = f(depth, velocity)` -> CMP/WARR
   - `ampl = f(depth, antenna separation)` -> CMPAnalysis
-  - `ampl = f(freq/phase, pos)`
-  - `ampl = f(depth, wavenumber/phase)`
-  - `ampl = f(freq/phase, wavenumber/phase)`
+  - `ampl = f(freq/phase, pos)` -> f-x
+  - `ampl = f(depth, wavenumber/phase)` f-k
+  - `ampl = f(freq/phase, wavenumber/phase)` phase-x, ...
 
 
 Empty slots:

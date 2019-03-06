@@ -45,6 +45,7 @@ setClass(
 
 - slot **`@signal'** (what is measured, computed):
     - amplitude
+    - phase
     - coherency
     - semblance
     - energy

@@ -7,6 +7,7 @@ Type of GPR data
 - f-k-spectrum
 - x-k-spectrum
 - eigenimage (a<sub>1</sub>I<sub>1</sub> + a<sub>2</sub>I<sub>2</sub> + ...)
+- inst. phase/frequency
 
 
 **Class `GPRvirtual`**

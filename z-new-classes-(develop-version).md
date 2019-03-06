@@ -86,6 +86,8 @@ setClass(
     coord        = "matrix",     # trace coordinates (x,y,z)
     rec          = "matrix",     # receiver coordinates (x,y,z)
     trans        = "matrix",     # transmitter coordinates (x,y,z)
+
+    ypr          = "matrix       # yaw - pitch - roll
   )
 )
 ```

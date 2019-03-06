@@ -94,6 +94,13 @@ setClass(
 )
 ```
 
+`
+if YLINE then
+  set coord[, 2] <- xpos
+else
+  set coord[, 1] <- xpos
+
+
 **Class `GPRstack`**
 
 ```r

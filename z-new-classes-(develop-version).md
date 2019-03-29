@@ -162,7 +162,7 @@ setClass(
     antseps  = "numeric",     # antenna separation of the GPR profiles
     freqs    = "numeric",     # frequencies of the GPR profiles
     
-    spunit   = "character",   # spatial unit
+    spunit   = "character",   # spatial unit   !!!length = 1!!!
     crs      = "CRS",         # coordinate reference system of @coords
     coords   = "list",        # (x,y,z) coordinates for each profiles
     intersec = "list",        # (x,y) position of the profile intersections
@@ -172,7 +172,7 @@ setClass(
 
     nz     = "integer",       # number of vertical samples
     dz     = "numeric",       # time/depth sampling
-    zunit    = "character"    # time/depth unit
+    zunit    = "character"    # time/depth unit   !!!length = 1!!!
 
     fids     = "list"          # fiducials of the GPR profiles
   )

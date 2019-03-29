@@ -166,12 +166,13 @@ setClass(
     crs      = "CRS",         # coordinate reference system of @coords
     coords   = "list",        # (x,y,z) coordinates for each profiles
     intersec = "list",        # (x,y) position of the profile intersections
-    # ? coordref = "numeric",   # coordinates references
+    # ? coordref = "numeric",  # coordinates references
     
-    ntraces  = "numeric"      # to control if nrow(@coord) == ncol(x[[i]])
+    ntraces  = "integer",     # to control if nrow(@coord) == ncol(x[[i]])
 
-    zwin     = "numeric",     # depth/time window (vertical)
-    zunit    = "character",   # time/depth unit
+    nz     = "integer",       # number of vertical samples
+    dz     = "numeric",       # time/depth sampling
+    zunit    = "character"    # time/depth unit
 
     fids     = "list"          # fiducials of the GPR profiles
   )

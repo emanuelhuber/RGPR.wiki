@@ -1,6 +1,9 @@
 Type of GPR data
 - reflection
 - CMP
+- WAR
+
+Transformed data:
 - CMP Analysis
 - Tensor (Jxx, Jyy, Jxy)
 - f-x-spectrum (f-x, phase-x)

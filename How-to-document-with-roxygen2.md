@@ -13,11 +13,11 @@ emanuel.huber@alumni.ethz.ch
 #'
 #' Details
 #' @param parameter1 [\code{character(1)}]\cr
-#'                   Description parameter1
-#'                   Default is 1.
+#'                   Description parameter1.
+#'                   Default: 1
 #' @param parameter2 [\code{numeric}] \cr
 #'                   Description parameter2
-#'                   Default is 100.100.
+#'                   Default: 100.100.
 #' @return A nice value
 #' examples
 #' sum(1:10)
@@ -36,7 +36,7 @@ A scalar integer parameter
 ```r
 #' @param n [\code{integer(1)}]\cr
 #'          My argument.
-#'          Default is 1.
+#'          Default: 1
 ```
 
 An integer vector of arbitrary size

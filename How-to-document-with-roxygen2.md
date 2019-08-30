@@ -64,8 +64,8 @@ Adapted from [source](https://stackoverflow.com/questions/8855589/a-comprehensiv
 |logical vector      |`[\code{logical(n)}]`                  | `[\code{logical}]`        |
 |integer vector      |`[\code{integer(n)}]`                  | `[\code{integer}]`        |
 |numeric vector      |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |
-|complex vector      |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |
-|character vector    |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |
+|complex vector      |`[\code{complex(n)}]`                  | `[\code{complex}]`        |
+|character vector    |`[\code{character(n)}]`                | `[\code{character}]`      |
 |raw vector          |`[\code{raw(n)}]`                      | `[\code{raw}]`            |
 |                    |                                       |                           |
 |factor              |??                                     |??                         |

@@ -57,10 +57,11 @@ Data type for returned object.
 #'         Returns the length of the vector.
 ```
 
-Adapted from [source](https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-of-things-in-r-mode-and-class-and-type):
+Adapted from [source](https://stackoverflow.com/questions/8855589/a-comprehensive-survey-of-the-types-of-things-in-r-mode-and-class-and-type), see also [checkMate package](https://github.com/mllg/checkmate):
 
 |       type         |defined length                         | undefined length          |
 |--------------------|---------------------------------------|---------------------------|
+| any type           |                                       | `[\coed{any}]`            |
 |logical vector      |`[\code{logical(n)}]`                  | `[\code{logical}]`        |
 |integer vector      |`[\code{integer(n)}]`                  | `[\code{integer}]`        |
 |numeric vector      |`[\code{numeric(n)}]`                  | `[\code{numeric}]`        |

@@ -121,6 +121,16 @@ emanuel.huber@alumni.ethz.ch
     ```
 * Use `apply()`, `lapply()`, `Mapply()`, `outer()`, `Reduce()`, `Filter()`, `Map()`, `Negate()`, `Position()`, `replicate()`, etc. when possible
 
+## Function structure
+
+#. head: first parameter = `x` (GPR object)
+#. slot check (optional)
+#. argument check
+#. private function applied to the data: `.fun(x@data)`
+#. update the slots if necessary
+#. update processing history: `proc(x) <- getArgs()`
+#. `return(...)`
+
 ## Keeping track of the processing
 
 The function `getArgs()` when put inside a method captures the method name, its argument names and the values passed to the arguments. Therefore, it is possible to keep track of the processing applied to the GPR data by storing the captured information into the `@proc` slot. The adopted notations is:

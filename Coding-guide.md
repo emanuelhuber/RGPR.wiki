@@ -135,11 +135,7 @@ setMethod("dcshift", "GPR", function(x, u, FUN = mean){
     shift <- matrix(apply(x[u,],2, FUN), nrow = nrow(x), 
                     ncol=ncol(x), byrow = TRUE)
     x <-  x - shift
-    # funName <- getFunName(FUN)
-    # proc(x) <- getArgs(addArgs = c('FUN' = getFunName(FUN)))
     proc(x) <- getArgs()
-    # proc(x) <- paste0("dcshift>u=", head(u,1),":",tail(u,1), "+", 
-                      # "FUN=",funName)
     return(x)
   } 
 )

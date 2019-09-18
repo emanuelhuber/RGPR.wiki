@@ -123,13 +123,13 @@ emanuel.huber@alumni.ethz.ch
 
 ## Function structure
 
-#. head: first parameter = `x` (GPR object)
-#. slot check (optional)
-#. argument check
-#. private function applied to the data: `.fun(x@data)`
-#. update the slots if necessary
-#. update processing history: `proc(x) <- getArgs()`
-#. `return(...)`
+- head: first parameter = `x` (GPR object)
+- slot check (optional)
+- argument check
+- private function applied to the data: `.fun(x@data)`
+- update the slots if necessary
+- update processing history: `proc(x) <- getArgs()`
+- `return(...)`
 
 ## Keeping track of the processing
 
